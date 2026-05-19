@@ -1,0 +1,35 @@
+{
+  "name": "zk-sync",
+  "version": "2.0.0",
+  "description": "ZKTeco multi-device sync + management UI for DOHIS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "sync:once": "node src/index.js --once",
+    "sync:users": "node src/index.js --once --users-only",
+    "sync:logs": "node src/index.js --once --logs-only",
+    "sync:time": "node src/index.js --time-sync",
+    "test:connect": "node src/index.js --test",
+    "inspect": "node src/inspect.js",
+    "api": "node api/server.js",
+    "api:dev": "nodemon api/server.js",
+    "web:dev": "cd web && npm run dev",
+    "web:build": "cd web && npm run build",
+    "help": "node src/index.js --help"
+  },
+  "dependencies": {
+    "node-zklib": "github:caobo171/node-zklib",
+    "mssql": "^10.0.2",
+    "mysql2": "^3.11.3",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "compression": "^1.7.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
